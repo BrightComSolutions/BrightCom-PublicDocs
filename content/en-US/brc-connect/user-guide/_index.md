@@ -11,6 +11,10 @@ description: >
 
 This guide covers day-to-day operations with BRC Connect, from processing incoming orders to managing outbound data synchronization. Whether you're handling orders manually or monitoring automated processes, this guide provides step-by-step instructions.
 
+## Batch Processing
+
+For high-volume processing, see the [Batch Processing](batch-processing/) guide. It explains dynamic batch sizing, Job Queue setup, performance monitoring, error isolation, and custom processors.
+
 ## User Roles
 
 BRC Connect supports different user roles with varying responsibilities:

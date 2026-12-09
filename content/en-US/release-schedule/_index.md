@@ -8,7 +8,7 @@ BrightCom plans to submit app releases to Microsoft AppSource on the dates liste
 The regular release day is Wednesday.
 The schedule covers all BrightCom AppSource apps, although not every app is included in every release.
 
-> Last reviewed: 3 December 2026
+> Last reviewed: 9 December 2026
 
 ## Planned AppSource submissions
 
